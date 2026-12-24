@@ -72,3 +72,6 @@ kaggle.json
 # Local editor / assistant tooling (kept local, not part of the project)
 .claude/
 CLAUDE.md
+
+# CodeGraph local index (rebuilt per machine with `codegraph init`)
+.codegraph/
